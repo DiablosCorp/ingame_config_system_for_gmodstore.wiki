@@ -14,7 +14,7 @@ Please read carefully everything before opening any issue.
 
 ## Extra
 
-- [File example](wiki/EXAMPLE:-training-addon-configuration-for-gmodstore)
+- [File example](wiki/%5BEXAMPLE%5D-Training-addon-configuration-for-gmodstore)
 - [Elements list for tables](wiki/Elements-list)
 
 
