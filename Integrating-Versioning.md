@@ -18,11 +18,22 @@ By default, even when configuring your addon, this would appear when going to yo
 
 ![unversioned addon image](https://diablosdev.com/gmod/gmodstore/addon/medias/unversioned_addon.jpg)
 
-This is because a API key is required in order for the addon versions to be taken.
-You need to create a API key by going [here](https://www.gmodstore.com/settings/apikeys), with the permission to "_Read addons_".
+This is because an Access Token* is required in order for the addon versions to be taken.
+You need to [create an Access Token](https://www.gmodstore.com/settings/personal-access-tokens) with the _users:read_, _products:read_, _products-version:read_ abilities.
 
 Then, I have not made a proper website to enter it and secure it (_I don't even know if I will do so at the moment_), so you would need to send me a private message on gmodstore with:
-- your API key
-- the addons ID you want me to add on the system
+- your Access Token
+- the addons ID you want me to add on the system (not the **Legacy IDs!**)
 
-I will then add your API key onto my system and the versioning system will work for your addons!
+I will then add manually your data onto my system and the versioning system will work for your addons!
+
+## In a few days
+
+**Once my website is done with the V3 API**, you'll be able to put everything on the website instead of contacting me. Requirements will be:
+- Your UserID (you can find this information in the _Settings tab_)
+- An access token
+
+You'll then be able to select which addons are being enabled / disabled for the versioning part.
+
+
+_*Access Token is the new way to get data through the V3 API on gmodstore. Before the V3 came out, requirements were API Key._
