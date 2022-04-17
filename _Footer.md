@@ -1,0 +1,1 @@
+If you have any issue with the script after you've read the whole wiki, then don't hesitate to open a Issue on GitHub!
